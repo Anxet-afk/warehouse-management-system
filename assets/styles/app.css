@@ -1,0 +1,3 @@
+/ * Основные стили приложения (Bootstrap подключается в base.html.twig через CDN или локально из public/) * /
+
+body { background: #f6f7f9; }
